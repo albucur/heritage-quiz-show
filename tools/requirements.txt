@@ -1,0 +1,4 @@
+# QA scripts (tools/qa/*.py) drive headless Chromium through Playwright.
+playwright>=1.40
+# Only needed for tools/deploy/build_cf_deploy.py (Cloudflare Pages content hash).
+blake3>=0.4
